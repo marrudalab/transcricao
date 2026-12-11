@@ -2,7 +2,7 @@
 
 PWA (Progressive Web App) de transcrição de voz para texto em tempo real, criado para facilitar a comunicação entre **pessoas surdas e ouvintes**.
 
-🔗 **Demo:** http://markuseagle39.github.io/transcricao/
+🔗 **Demo:** https://marrudalab.github.io/transcricao/
 
 ## Sobre
 
